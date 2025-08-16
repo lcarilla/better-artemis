@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "BetterArtemis",
+  "version": "1.0",
+  "description": "make artemis better",
+  "permissions": ["scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
